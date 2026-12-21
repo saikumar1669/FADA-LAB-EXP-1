@@ -1,0 +1,6 @@
+id,name,maths,physics,chemistry
+1,SAI KUMAR,85,78,92
+2,Anita,67,72,58
+3,Kiran,45,50,38
+4,Sneha,92,88,95
+5,Arjun,73,64,70
